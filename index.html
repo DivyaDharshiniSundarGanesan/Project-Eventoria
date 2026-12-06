@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101027" />
+  <title>EVENTOPIA — Discover. Participate. Achieve.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Eventopia home"><span class="brand-mark">✦</span> EVENT<span>OPIA</span></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Toggle menu">☰</button>
+    <nav id="mainNav">
+      <a href="#discover">Discover</a><a href="#hackathons">Hackathons</a><a href="#arena">Arena</a>
+      <a href="#learn">Learn</a><a href="#dashboard">Dashboard</a>
+    </nav>
+    <div class="top-actions"><button class="icon-btn" id="notificationBtn" title="Notifications">♧<i id="notificationDot"></i></button><button class="btn btn-small btn-outline" id="profileBtn">My Space ↗</button></div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> THE STUDENT EVENT ECOSYSTEM</div>
+        <h1>YOUR NEXT BIG<br><span>OPPORTUNITY</span><br>STARTS HERE.</h1>
+        <p class="hero-lead">One platform. Endless possibilities. Discover events, build teams, turn bold ideas into real projects, and make your next achievement count.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#discover">Explore Events <span>↗</span></a><a class="btn btn-glass" href="#hackathons">Join Hackathons <span>✦</span></a></div>
+        <div class="hero-proof"><div class="avatar-stack"><b> A </b><b> K </b><b> R </b><b> + </b></div><span><strong>Built for curious minds</strong><small>Learn • Compete • Create • Grow</small></span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-core"><span class="core-star">✦</span><strong>MAKE<br>IT HAPPEN</strong><small>YOUR MOMENT IS NOW</small></div>
+        <div class="float-card float-card-top"><span class="float-icon purple">⌘</span><span><b>Hackathons</b><small>Build the future</small></span><em>↗</em></div>
+        <div class="float-card float-card-bottom"><span class="float-icon pink">✧</span><span><b>New connections</b><small>Find your people</small></span><em>✦</em></div>
+        <div class="spark spark-one">✦</div><div class="spark spark-two">✧</div><div class="spark spark-three">✦</div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 05</span></div>
+    </section>
+
+    <section class="stats section-wrap">
+      <div><strong data-count="12000">12K+</strong><span>STUDENT COMMUNITY</span></div><div><strong data-count="850">850+</strong><span>EVENT EXPERIENCES</span></div><div><strong data-count="320">320+</strong><span>IDEAS IN MOTION</span></div><div><strong>24/7</strong><span>YOUR NEXT CHANCE</span></div>
+    </section>
+
+    <section class="section-wrap section-block" id="discover">
+      <div class="section-heading"><div><div class="eyebrow">FIND YOUR NEXT EXPERIENCE</div><h2>Explore the <span>universe.</span></h2></div><p>From first-time workshops to high-energy competitions, find something worth showing up for.</p></div>
+      <div class="toolbar">
+        <label class="searchbox">⌕ <input id="eventSearch" type="search" placeholder="Search events, skills or interests..." /></label>
+        <select id="categoryFilter"><option value="all">All categories</option><option>Hackathons</option><option>Coding</option><option>Technical</option><option>Cultural</option><option>Sports</option><option>Workshop</option><option>Webinar</option><option>Entrepreneurship</option><option>Gaming</option><option>Creative</option></select>
+        <select id="modeFilter"><option value="all">Any mode</option><option>Online</option><option>Offline</option></select>
+        <select id="dateFilter"><option value="all">Any date</option><option value="week">Next 7 days</option><option value="month">Next 30 days</option></select>
+      </div>
+      <div class="category-strip" id="categoryStrip">
+        <button class="category-chip active" data-category="all">✦ All events</button><button class="category-chip" data-category="Hackathons">⌘ Hackathons</button><button class="category-chip" data-category="Coding">⟨/⟩ Coding</button><button class="category-chip" data-category="Cultural">♫ Cultural</button><button class="category-chip" data-category="Workshop">◈ Workshops</button><button class="category-chip" data-category="Sports">⚡ Sports</button><button class="category-chip" data-category="Creative">✧ Creative</button>
+      </div>
+      <div class="event-grid" id="eventGrid"></div>
+    </section>
+
+    <section class="hackathon-section" id="hackathons">
+      <div class="section-wrap section-block">
+        <div class="section-heading"><div><div class="eyebrow">THINK BIG. BUILD TOGETHER.</div><h2>The Hackathon <span>Hub.</span></h2></div><p>Your launchpad for ambitious ideas. Discover challenges, form your crew, and ship something meaningful.</p></div>
+        <div class="hack-feature">
+          <div><span class="mini-label">FEATURED EXPERIENCE · DEMO</span><h3>Ideas don't change the world.<br><span>People who build do.</span></h3><p>Explore hackathon opportunities, find teammates with complementary skills and keep every milestone in one place.</p><a href="#ideas" class="text-link">Explore the idea library ↗</a></div>
+          <div class="countdown-panel"><span>NEXT DEMO HACKATHON</span><strong id="countdown">-- : -- : --</strong><small>Countdown preview · demo schedule</small><div class="countdown-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        </div>
+        <div class="subhead"><div><span class="eyebrow">OPPORTUNITIES AHEAD</span><h3>Upcoming hackathons</h3></div><span class="demo-note">All entries are fictional demo content</span></div>
+        <div class="hack-grid" id="hackathonGrid"></div>
+        <div class="subhead" id="ideas"><div><span class="eyebrow">START WITH A SPARK</span><h3>Hackathon idea library</h3></div><span class="demo-note">15 starter concepts</span></div>
+        <div class="toolbar compact"><label class="searchbox">⌕ <input id="ideaSearch" placeholder="Search ideas..." /></label><select id="ideaCategory"><option value="all">All domains</option><option>Artificial Intelligence</option><option>Healthcare</option><option>Education</option><option>Agriculture</option><option>Environment</option><option>Cybersecurity</option><option>Smart Cities</option><option>FinTech</option><option>Social Innovation</option></select></div>
+        <div class="idea-grid" id="ideaGrid"></div>
+        <div class="two-panels">
+          <div class="panel" id="teamPanel"><div class="panel-title"><div><span class="eyebrow">BUILD YOUR CREW</span><h3>Team formation</h3></div><span class="panel-icon">♧</span></div>
+            <form id="teamForm" class="mini-form"><input name="teamName" placeholder="Team name" required><input name="members" placeholder="Member names (comma separated)" required><input name="skills" placeholder="Skills: Python, UI/UX, AI..." required><button class="btn btn-primary" type="submit">Create team +</button></form><div id="teamList" class="team-list"></div>
+          </div>
+          <div class="panel"><div class="panel-title"><div><span class="eyebrow">CHOOSE A DIRECTION</span><h3>Problem statements</h3></div><span class="panel-icon">◎</span></div><div id="problemList" class="problem-list"></div></div>
+        </div>
+        <div class="panel submission-panel"><div class="panel-title"><div><span class="eyebrow">SHOW WHAT YOU BUILT</span><h3>Project submission</h3></div><span class="panel-icon">↗</span></div>
+          <form id="submissionForm" class="submission-form">
+            <input name="project" placeholder="Project name" required><input name="team" placeholder="Team name" required>
+            <input name="tech" placeholder="Technologies used" required><input name="github" type="url" placeholder="GitHub repository URL (https://...)" required>
+            <input name="demo" type="url" placeholder="Demo link (optional)"><textarea name="description" placeholder="Tell us what your project does..." required></textarea>
+            <button class="btn btn-primary" type="submit">Submit project ↗</button>
+          </form><div id="submissionList" class="submission-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="arena">
+      <div class="section-heading"><div><div class="eyebrow">TEST YOUR EDGE</div><h2>Enter the <span>arena.</span></h2></div><p>Short challenges. Big breakthroughs. Put your skills to the test and climb your personal leaderboard.</p></div>
+      <div class="arena-layout"><div class="arena-feature"><div class="arena-orb">⌘</div><span class="mini-label">YOUR NEXT CHALLENGE</span><h3>Ready, set,<br><span>level up.</span></h3><p>Choose a challenge, track your progress and collect points as you participate.</p><div class="arena-score"><strong id="pointsValue">0</strong><small>YOUR EVENTOPIA POINTS</small></div></div><div class="competition-list" id="competitionList"></div></div>
+      <div class="leaderboard panel"><div class="panel-title"><div><span class="eyebrow">COMMUNITY SPOTLIGHT</span><h3>Leaderboard</h3></div><span class="demo-note">Sample rankings</span></div><div id="leaderboard"></div></div>
+    </section>
+
+    <section class="learn-section" id="learn"><div class="section-wrap section-block">
+      <div class="section-heading"><div><div class="eyebrow">LEARN FROM THE DOERS</div><h2>Make time to <span>learn.</span></h2></div><p>Practical sessions and fresh perspectives to help you move from curious to confident.</p></div>
+      <div class="workshop-grid" id="workshopGrid"></div>
+    </div></section>
+
+    <section class="section-wrap section-block dashboard-section" id="dashboard">
+      <div class="section-heading"><div><div class="eyebrow">YOUR PERSONAL HQ</div><h2>Your journey, <span>in motion.</span></h2></div><p>Keep track of registrations, teams, projects and the milestones you make along the way.</p></div>
+      <div class="dashboard-top"><div class="profile-card"><div class="profile-avatar">S</div><div><span class="eyebrow">STUDENT SPACE</span><h3 id="dashName">Welcome, achiever!</h3><p id="dashEmail">Your participation snapshot</p></div><button class="edit-profile" id="editProfile">Edit profile ↗</button></div><div class="dash-metric"><strong id="regCount">0</strong><span>REGISTERED</span></div><div class="dash-metric"><strong id="teamCount">0</strong><span>YOUR TEAMS</span></div><div class="dash-metric"><strong id="submissionCount">0</strong><span>SUBMISSIONS</span></div></div>
+      <div class="dashboard-columns"><div class="panel"><div class="panel-title"><h3>My registrations</h3><span class="panel-icon">▤</span></div><div id="myRegistrations" class="dashboard-list"></div></div><div class="panel"><div class="panel-title"><h3>Saved events</h3><span class="panel-icon">♡</span></div><div id="savedEvents" class="dashboard-list"></div></div><div class="panel"><div class="panel-title"><h3>My activity</h3><span class="panel-icon">✧</span></div><div id="activityList" class="dashboard-list"></div></div></div>
+      <div class="dashboard-columns lower-dash"><div class="panel"><div class="panel-title"><h3>Hackathon progress</h3><span class="panel-icon">⌘</span></div><div id="hackProgress" class="dashboard-list"></div></div><div class="panel"><div class="panel-title"><h3>Achievements</h3><span class="panel-icon">♛</span></div><div class="badges"><div class="achievement"><b>✦</b><span>First Step</span><small>Register for an event</small></div><div class="achievement"><b>⌘</b><span>Team Builder</span><small>Create a team</small></div><div class="achievement"><b>↗</b><span>Maker Mode</span><small>Submit a project</small></div></div></div></div>
+    </section>
+
+    <section class="organizer-section"><div class="section-wrap section-block"><div class="section-heading"><div><div class="eyebrow">FOR THE PEOPLE WHO MAKE IT HAPPEN</div><h2>Organizer <span>studio.</span></h2></div><p>Prototype your event operations: publish a listing, review local registrations and manage event status.</p></div>
+      <div class="organizer-layout"><form id="eventForm" class="panel organizer-form"><div class="panel-title"><h3>Create an event</h3><span class="demo-note">Local prototype</span></div><input name="title" placeholder="Event title" required><div class="form-row"><select name="category"><option>Technical</option><option>Hackathons</option><option>Coding</option><option>Cultural</option><option>Sports</option><option>Workshop</option><option>Webinar</option><option>Creative</option></select><select name="mode"><option>Offline</option><option>Online</option></select></div><div class="form-row"><input name="date" type="date" required><input name="venue" placeholder="Venue / platform" required></div><input name="organizer" placeholder="Organizer / institution" required><input name="access" type="url" placeholder="Official external link (optional)"><textarea name="description" placeholder="Short event description" required></textarea><button class="btn btn-primary" type="submit">Publish demo event +</button></form>
+      <div class="panel"><div class="panel-title"><h3>Manage events</h3><span class="demo-note">Organizer controls</span></div><div id="organizerEvents" class="dashboard-list"></div><div class="organizer-foot">Changes are stored only in this browser's Local Storage. No cloud publishing.</div></div></div>
+    </div></section>
+  </main>
+
+  <footer><div class="section-wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">✦</span> EVENT<span>OPIA</span></a><p>Discover. Participate. Achieve.</p><span>© 2026 EVENTOPIA · FRONT-END DEMO</span></div></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop"><div class="modal" role="dialog" aria-modal="true"><button class="modal-close" id="modalClose">×</button><div id="modalContent"></div></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
